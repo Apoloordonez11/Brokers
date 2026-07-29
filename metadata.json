@@ -1,0 +1,6 @@
+{
+  "name": "Squeeze Page Seguros Ecuador",
+  "description": "Landing page de captura inmediata para cotización y comparación de seguros médicos en Ecuador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
